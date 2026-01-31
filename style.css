@@ -1,0 +1,35 @@
+.center{
+    background-color: azure;
+    align-self: center ;
+    gap: 4px;
+}
+.col{
+    background-color: antiquewhite;
+    padding: 50px;
+    width: 150px;
+}
+.prof-details{
+    display: flex;
+    flex-direction: column;
+}
+.profile{
+    margin: 50px 50px 80px 50px;
+}
+.home-main{
+    margin-left: 250px;
+    margin-right: 250px;
+    background-color: azure;
+}
+.center-item{
+    margin-left: 25px;
+    margin-right: 25px;
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+}
+.container{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
